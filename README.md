@@ -48,3 +48,8 @@ Si no tienes `dotnet-ef`: `dotnet tool install --global dotnet-ef --version 9.0.
 - `Data/ApplicationDbContext.cs` y `Migrations/`: usuarios en SQL Server con nombre unico y contrasena almacenada como hash.
 
 Plantilla didactica para desarrollo local. Para un sistema de produccion, utiliza un proveedor de identidad (OIDC/OAuth) y una estrategia de seguridad acorde a la aplicacion. No subas claves al repositorio.
+
+
+
+dotnet ef migrations add AgregaGeneros
+dotnet ef database update
