@@ -51,5 +51,6 @@ Plantilla didactica para desarrollo local. Para un sistema de produccion, utiliz
 
 
 
-dotnet ef migrations add AgregaGeneros
-dotnet ef database update
+- dotnet ef migrations add AgregaGeneros
+
+- dotnet ef database update
