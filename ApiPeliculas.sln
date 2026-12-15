@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiPeliculas", "ApiPeliculas\ApiPeliculas.csproj", "{2010CB1B-AFD1-4845-9A9A-A8F5BD4DE584}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2010CB1B-AFD1-4845-9A9A-A8F5BD4DE584}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2010CB1B-AFD1-4845-9A9A-A8F5BD4DE584}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2010CB1B-AFD1-4845-9A9A-A8F5BD4DE584}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2010CB1B-AFD1-4845-9A9A-A8F5BD4DE584}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5EF23FD2-0793-49E8-B432-BB9414DDCD3A}
+	EndGlobalSection
+EndGlobal

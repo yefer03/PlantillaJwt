@@ -1,0 +1,15 @@
+﻿using System.ComponentModel.DataAnnotations.Schema;
+
+namespace ApiPeliculas.Modelos.Dtos
+{
+    public class CrearPeliculaDto
+    {
+        public string Nombre { get; set; }
+        public string Descripcion { get; set; }
+        public string Duracion { get; set; }
+        public string RutaImagen { get; set; }
+        public enum CrearTipoClasificacion { Siete, Trece, Dieciseis, Dieciocho }
+        public CrearTipoClasificacion Clasificacion { get; set; }
+        public int CategoriaId { get; set; }
+    }
+}
